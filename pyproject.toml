@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "thingsboard-python-client"
-version = "4.4.0"
+version = "4.4.2"
 description = "Monorepo root — version source for all ThingsBoard Python client editions"
 package-mode = false
 
